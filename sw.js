@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tokeon-us-20261114_live_espn';
+const CACHE_NAME = 'tokeon-us-20261125_admin_dash';
 self.addEventListener('install', function(e) {
   self.skipWaiting();
 });
